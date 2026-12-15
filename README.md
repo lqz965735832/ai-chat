@@ -16,7 +16,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Configure `ZHIPU_API_KEY` in `.env.local`, then upload a text-based PDF resume (up to 5 MB) on the page and start the interview. Scanned PDFs without selectable text are not supported. The extracted resume text is sent to Zhipu AI with each chat request; upload only information you are comfortable sharing. The application does not save the uploaded PDF or extracted text on the server.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
